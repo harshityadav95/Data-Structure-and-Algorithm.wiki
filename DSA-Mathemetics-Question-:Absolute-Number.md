@@ -31,6 +31,12 @@ Constraints:
 
 
 Solution :  
+   
+    if(I>0) return (I);
+    else if(I<0) return (I*-1);
+    else return(0);
+    // Your code here
 
- 
+
+
 
