@@ -1,0 +1,27 @@
+## Mutliplication Under Modulo
+
+You are given two numbers a and b. You need to find the multiplication of a and b under modulo M (M as 10^9+7)
+
+Input:
+a = 92233720368547758
+b = 92233720368547758
+Output: 484266119
+Explanation: Multiplication of a and b 
+under modulo M will be 484266119.
+
+Input:
+a = 1000000007
+b = 1000000007
+Output: 0
+Explanation: Multiplication of a and b
+under modulo M is 0.
+
+You don't need to read input or print anything. Your task is to complete the function multiplicationUnderModulo() that takes a and b as parameters and returns multiplication of a and b under modulo M.
+
+**Expected Time Complexity : O(1)**
+
+**Expected Auxilliary Space :  O(1)**
+
+
+``    int M=1000000007;``
+    ``return(((a%M)*(b%M))%M);``
